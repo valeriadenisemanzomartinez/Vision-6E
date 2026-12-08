@@ -3,7 +3,7 @@
 Este repositorio contiene un proyecto de visión por computadora implementado en **Google Colab** (`.ipynb`). El sistema utiliza aprendizaje por transferencia (*Transfer Learning*) sobre la arquitectura preentrenada **MobileNetV2** para clasificar imágenes en categorías personalizadas.
 
 ## 📋 Descripción del Proyecto
-El modelo fue entrenado para identificar y clasificar imágenes en 3 clases categorías: mi perro, peluche de totodile y tazas utilizando un conjunto de datos propio de **[total de fotos]** imágenes divididas en 80% para entrenamiento y 20% para validación.
+El modelo fue entrenado para identificar y clasificar imágenes en 3 clases categorías: mi perro, peluche de totodile y tazas utilizando un conjunto de datos propio de 30 y 5 para pruebas imágenes divididas en 80% para entrenamiento y 20% para validación.
 
 ## 🛠️ Tecnologías y Arquitectura
 * **Entorno:** Google Colab (Python 3)
