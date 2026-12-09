@@ -13,6 +13,12 @@ El modelo fue entrenado para identificar y clasificar imágenes en 3 clases cate
 * **Entrenamiento:** Optimizador `Adam`, función de pérdida `sparse_categorical_crossentropy`, `batch_size=16` durante **8 épocas**.
 * **Visualización y métricas:** `NumPy`, `Matplotlib` y `Scikit-learn` (gráficas de exactitud y matriz de confusión).
 
+<img width="573" height="403" alt="Captura de pantalla 2026-12-08 181024" src="https://github.com/user-attachments/assets/da370391-96f1-4967-a9ea-45d0fa5739cd" />
+<img width="652" height="420" alt="idjfvnor" src="https://github.com/user-attachments/assets/963919f9-ab71-46e1-8c17-e9961ad52531" />
+
+<img width="519" height="423" alt="defjbn" src="https://github.com/user-attachments/assets/a1d6bb4e-8a2d-4f4a-9762-04ccb8b281ef" />
+
+
 ## 📂 Estructura del Repositorio
 ```text
 Vision-6E/
@@ -20,7 +26,6 @@ Vision-6E/
 ├── [clasificador_valeria].ipynb   # Notebook con el flujo completo de carga, entrenamiento y prueba
 └── README.md                      # Documentación del proyecto
 
-<img width="573" height="403" alt="Captura de pantalla 2026-12-08 181024" src="https://github.com/user-attachments/assets/b25e2567-665c-4f49-98e6-995ece4b42f6" />
 
 <img width="652" height="420" alt="idjfvnor" src="https://github.com/user-attachments/assets/9b5ca83e-1685-48df-b3ba-3b8b10d6dcb9" />
 
