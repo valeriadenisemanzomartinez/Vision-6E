@@ -19,3 +19,12 @@ Vision-6E/
 │
 ├── [clasificador_valeria].ipynb   # Notebook con el flujo completo de carga, entrenamiento y prueba
 └── README.md                      # Documentación del proyecto
+
+<img width="573" height="403" alt="Captura de pantalla 2026-12-08 181024" src="https://github.com/user-attachments/assets/b25e2567-665c-4f49-98e6-995ece4b42f6" />
+
+<img width="652" height="420" alt="idjfvnor" src="https://github.com/user-attachments/assets/9b5ca83e-1685-48df-b3ba-3b8b10d6dcb9" />
+
+<img width="519" height="423" alt="defjbn" src="https://github.com/user-attachments/assets/12d2f6f1-31f9-4b77-a9e4-f7f0a8270171" />
+
+
+
